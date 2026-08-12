@@ -1,0 +1,28 @@
+{
+  "id": "conv-1786460940008-m3rcto4l3",
+  "providerId": "codex",
+  "title": "介绍我的功能与能力",
+  "titleGenerationStatus": "success",
+  "createdAt": 1786460940010,
+  "lastActivityAt": 1786502224387,
+  "sessionId": "019ff3d4-3f38-79c1-953e-08f996ade907",
+  "selectedModel": "deepseek-v4-flash",
+  "providerState": {
+    "threadId": "019ff3d4-3f38-79c1-953e-08f996ade907",
+    "nativeConversationContextEstablished": true,
+    "sessionFilePath": "C:\\Users\\lecoo\\.codex\\sessions\\2026\\08\\12\\rollout-2026-08-12T10-36-41-019ff3d4-3f38-79c1-953e-08f996ade907.jsonl",
+    "transcriptRootPath": "C:\\Users\\lecoo\\.codex\\sessions",
+    "workspaceDependencyToolVersion": 1
+  },
+  "currentNote": "欢迎.md",
+  "usage": {
+    "inputTokens": 12545,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 12288,
+    "contextWindow": 996147,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 12545,
+    "percentage": 1,
+    "model": "deepseek-v4-flash"
+  }
+}

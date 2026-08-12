@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "conversationId": "conv-1786460940008-m3rcto4l3",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786502200940-79r82v9",
+      "userTurnOrdinal": 1,
+      "state": "accepted",
+      "localMessageId": "msg-1786502200862-m0mw9cl",
+      "timestamp": 1786502200862,
+      "rawDisplayText": "介绍你自己",
+      "canonicalText": "介绍你自己",
+      "context": {
+        "currentNote": {
+          "path": "欢迎.md"
+        }
+      },
+      "images": [],
+      "contentDigest": "75ae94b37821a729cd432ea3429f75393eeffa55675b57b6a2c563a62795ff3f",
+      "providerUserMessageId": "019ff3d4-40aa-79b0-93ad-5107b153cacf"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1786502213986-uad7u68",
+      "userTurnOrdinal": 2,
+      "state": "accepted",
+      "localMessageId": "msg-1786502213983-r6xg57n",
+      "timestamp": 1786502213983,
+      "rawDisplayText": "介绍你自己",
+      "canonicalText": "介绍你自己",
+      "images": [],
+      "contentDigest": "75ae94b37821a729cd432ea3429f75393eeffa55675b57b6a2c563a62795ff3f",
+      "providerUserMessageId": "019ff3d4-716a-7ab2-9379-18d84ac92a22",
+      "providerAssistantMessageId": "db425047-fcf0-4a9a-8ab1-8351f2602ecb"
+    }
+  ]
+}
